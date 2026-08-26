@@ -1,0 +1,15 @@
+﻿# IDE / Agent internal configs
+.agents/
+.opencode/
+.vscode/
+
+# OS metadata
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak

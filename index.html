@@ -1,0 +1,2506 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>徐秉鴻老師 ‧ 卓越教案與課程研發成果館 | Ping-Hung Hsu Curriculum Showcase</title>
+  <meta name="description" content="苗栗縣永貞國小徐秉鴻老師歷年主筆與指導之卓越教案成果展覽館。涵蓋跨領域美感、毒品防制思辨、生命教育、國際文史、自然科學探究及標準本位評量等獲獎作品。">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;600;700;900&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --font-serif: "Noto Serif TC", Georgia, serif;
+      --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, monospace;
+      --font-display: "Cinzel", var(--font-serif);
+
+      --navy-950: #080d1a;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --navy-700: #334155;
+      
+      --gold-600: #b45309;
+      --gold-500: #d97706;
+      --gold-400: #f59e0b;
+      --gold-100: #fef3c7;
+      --gold-50:  #fffbeb;
+
+      --paper-bg: #f8fafc;
+      --paper-card: #ffffff;
+      --paper-border: #e2e8f0;
+      
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --text-light: #94a3b8;
+
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.12);
+      --shadow-xl: 0 20px 40px rgba(15, 23, 42, 0.16);
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-full: 9999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--paper-bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Honor Ribbon */
+    .top-ribbon {
+      background: linear-gradient(90deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      color: #cbd5e1;
+      font-size: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(217, 119, 6, 0.3);
+    }
+    .top-ribbon .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .top-ribbon-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold-400);
+      font-weight: 600;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--paper-border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      transition: box-shadow 0.2s ease;
+    }
+    .navbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 72px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--gold-600) 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 900;
+      box-shadow: 0 3px 8px rgba(180, 83, 9, 0.25);
+    }
+    .brand-text h1 {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.2;
+    }
+    .brand-text p {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+    .nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy-700);
+      transition: color 0.15s;
+    }
+    .nav-link:hover {
+      color: var(--gold-600);
+    }
+    .btn-coprep {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn-coprep:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 10% 20%, rgba(217, 119, 6, 0.07) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, rgba(30, 58, 138, 0.06) 0%, transparent 40%),
+                  #ffffff;
+      border-bottom: 1px solid var(--paper-border);
+      padding: 64px 0 52px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-50);
+      color: var(--gold-600);
+      border: 1px solid rgba(217, 119, 6, 0.25);
+      padding: 5px 14px;
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      font-weight: 900;
+      color: var(--navy-950);
+      line-height: 1.25;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .hero-title span {
+      background: linear-gradient(135deg, var(--gold-600) 0%, var(--gold-500) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-philosophy {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      color: var(--navy-700);
+      line-height: 1.7;
+      margin-bottom: 24px;
+      padding-left: 16px;
+      border-left: 3px solid var(--gold-500);
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+    .hero-tag {
+      background: var(--paper-bg);
+      border: 1px solid var(--paper-border);
+      color: var(--navy-800);
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    
+    .hero-card {
+      background: linear-gradient(145deg, #ffffff, #f8fafc);
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .stat-item {
+      padding: 16px;
+      background: #ffffff;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-num.gold {
+      color: var(--gold-600);
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Main Showcase Section */
+    .showcase-section {
+      padding: 56px 0 80px;
+    }
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 40px;
+    }
+    .section-header h2 {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--navy-950);
+      margin-bottom: 10px;
+    }
+    .section-header p {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    /* Filters Bar */
+    .filters-wrapper {
+      background: #ffffff;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 36px;
+    }
+    .filter-group {
+      margin-bottom: 16px;
+    }
+    .filter-group:last-child {
+      margin-bottom: 0;
+    }
+    .filter-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--paper-bg);
+      border: 1px solid var(--paper-border);
+      color: var(--navy-700);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-btn:hover {
+      background: #ffffff;
+      border-color: var(--gold-400);
+      color: var(--gold-600);
+    }
+    .filter-btn.active {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: #ffffff;
+    }
+    .filter-count {
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: var(--radius-full);
+      background: rgba(0,0,0,0.06);
+    }
+    .filter-btn.active .filter-count {
+      background: var(--gold-500);
+      color: #ffffff;
+    }
+
+    /* Search & Result Count Bar */
+    .search-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--paper-border);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+      max-width: 440px;
+    }
+    .search-input-wrap svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+    }
+    .search-input {
+      width: 100%;
+      padding: 9px 16px 9px 38px;
+      font-size: 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--paper-border);
+      outline: none;
+      transition: border 0.15s;
+      background: var(--paper-bg);
+    }
+    .search-input:focus {
+      border-color: var(--navy-900);
+      background: #fff;
+    }
+    .result-info {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .result-info strong {
+      color: var(--navy-950);
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 28px;
+    }
+
+    .plan-card {
+      background: #ffffff;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      position: relative;
+    }
+    .plan-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: #cbd5e1;
+    }
+
+    .card-top {
+      padding: 18px 20px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      background: #fdfefe;
+    }
+    .award-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 10px;
+    }
+    .award-ribbon.first {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+    .award-ribbon.national {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+    .award-ribbon.special {
+      background: #fce7f3;
+      color: #be185d;
+      border: 1px solid #fbcfe8;
+    }
+
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy-950);
+      line-height: 1.35;
+      cursor: pointer;
+      transition: color 0.15s;
+    }
+    .card-title:hover {
+      color: var(--gold-600);
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .card-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-body {
+      padding: 18px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-desc {
+      font-size: 13.5px;
+      color: var(--navy-700);
+      line-height: 1.6;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .competency-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+    }
+    .chip {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .card-footer {
+      padding: 14px 20px;
+      background: #f8fafc;
+      border-top: 1px solid #f1f5f9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .btn-view-plan {
+      padding: 7px 16px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--navy-900);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-view-plan:hover {
+      background: var(--gold-600);
+    }
+    .btn-cert-preview {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold-600);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 4px;
+      transition: background 0.15s;
+    }
+    .btn-cert-preview:hover {
+      background: var(--gold-50);
+    }
+
+    /* Modal Styling */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(4px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    .modal-overlay.open {
+      display: flex;
+      opacity: 1;
+    }
+    .modal-container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 880px;
+      max-height: 90vh;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-xl);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: modalSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes modalSlideUp {
+      from { transform: translateY(20px) scale(0.98); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .modal-header {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid var(--paper-border);
+      position: relative;
+      background: #ffffff;
+    }
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--paper-border);
+      background: #ffffff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy-700);
+      font-size: 18px;
+      transition: all 0.15s;
+    }
+    .modal-close:hover {
+      background: #fee2e2;
+      color: #dc2626;
+      border-color: #fca5a5;
+    }
+    .modal-award-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy-950);
+      line-height: 1.35;
+      padding-right: 40px;
+    }
+    .modal-subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .modal-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--paper-border);
+      background: #f8fafc;
+      padding: 0 28px;
+      overflow-x: auto;
+    }
+    .modal-tab {
+      padding: 12px 18px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .modal-tab:hover {
+      color: var(--navy-900);
+    }
+    .modal-tab.active {
+      color: var(--navy-950);
+      border-bottom-color: var(--gold-600);
+      background: #ffffff;
+    }
+
+    .modal-body {
+      padding: 28px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+
+    /* Tab Layout Elements */
+    .detail-section {
+      margin-bottom: 24px;
+    }
+    .detail-section:last-child {
+      margin-bottom: 0;
+    }
+    .detail-heading {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-left: 3px solid var(--gold-600);
+      padding-left: 10px;
+    }
+    .detail-text {
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--navy-800);
+    }
+    .meta-box-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .meta-box {
+      background: #f8fafc;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+    }
+    .meta-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .meta-box-val {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy-950);
+    }
+
+    .step-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .step-item {
+      display: flex;
+      gap: 16px;
+      background: #fdfefe;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+    .step-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .step-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy-950);
+      margin-bottom: 4px;
+    }
+    .step-desc {
+      font-size: 13.5px;
+      color: var(--navy-700);
+      line-height: 1.55;
+    }
+
+    .rubric-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    .rubric-table th, .rubric-table td {
+      border: 1px solid var(--paper-border);
+      padding: 10px 14px;
+      text-align: left;
+    }
+    .rubric-table th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .official-citation-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-top: 16px;
+    }
+    .citation-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #92400e;
+      margin-bottom: 4px;
+    }
+    .citation-desc {
+      font-size: 13px;
+      color: #78350f;
+    }
+
+    .modal-footer {
+      padding: 16px 28px;
+      background: #f8fafc;
+      border-top: 1px solid var(--paper-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .modal-action-btns {
+      display: flex;
+      gap: 10px;
+    }
+    .btn-download-pdf {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: var(--radius-md);
+      background: var(--gold-600);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background 0.15s;
+    }
+    .btn-download-pdf:hover {
+      background: var(--gold-500);
+    }
+
+    /* Lightbox Modal */
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 15, 29, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 200;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox-overlay.open {
+      display: flex;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      color: #ffffff;
+      font-size: 32px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      line-height: 1;
+    }
+    .lightbox-img-wrapper {
+      max-width: 90vw;
+      max-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-img-wrapper img {
+      max-width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 8px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+    .lightbox-caption {
+      margin-top: 16px;
+      color: #e2e8f0;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: center;
+      max-width: 700px;
+    }
+
+    /* Honors Wall Section */
+    .honors-section {
+      background: #ffffff;
+      border-top: 1px solid var(--paper-border);
+      border-bottom: 1px solid var(--paper-border);
+      padding: 64px 0;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 36px;
+    }
+    .gallery-item {
+      background: #ffffff;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .gallery-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .gallery-thumb {
+      height: 170px;
+      background: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover .gallery-thumb img {
+      transform: scale(1.05);
+    }
+    .gallery-thumb-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.4);
+      opacity: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      transition: opacity 0.2s;
+    }
+    .gallery-item:hover .gallery-thumb-overlay {
+      opacity: 1;
+    }
+    .gallery-caption {
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.4;
+    }
+
+    /* Teacher Profile Section */
+    .profile-section {
+      padding: 64px 0;
+      background: var(--paper-bg);
+    }
+    .profile-card {
+      background: #ffffff;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-sm);
+    }
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 40px;
+    }
+    .profile-left {
+      text-align: center;
+      border-right: 1px solid var(--paper-border);
+      padding-right: 30px;
+    }
+    .profile-avatar-lg {
+      width: 100px;
+      height: 100px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--navy-950), var(--gold-600));
+      color: #ffffff;
+      font-family: var(--font-serif);
+      font-size: 44px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: var(--shadow-md);
+    }
+    .profile-name {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy-950);
+    }
+    .profile-school {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .cred-list {
+      margin-top: 20px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cred-item {
+      font-size: 12.5px;
+      color: var(--navy-800);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .profile-right h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy-950);
+      margin-bottom: 12px;
+    }
+    .profile-bio {
+      font-size: 14.5px;
+      line-height: 1.8;
+      color: var(--navy-700);
+      margin-bottom: 24px;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .skill-card {
+      background: #f8fafc;
+      border: 1px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+    .skill-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-600);
+      margin-bottom: 4px;
+    }
+    .skill-desc {
+      font-size: 12px;
+      color: var(--navy-700);
+      line-height: 1.5;
+    }
+
+    /* Co-Prep Call to Action Banner */
+    .cta-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 48px 0;
+      margin-top: 20px;
+    }
+    .cta-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    .cta-text h3 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .cta-text p {
+      font-size: 14px;
+      color: #94a3b8;
+      max-width: 600px;
+    }
+    .btn-cta {
+      padding: 12px 28px;
+      border-radius: var(--radius-full);
+      background: #ffffff;
+      color: #1e3a8a;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-cta:hover {
+      background: var(--gold-400);
+      color: var(--navy-950);
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: #ffffff;
+      border-top: 1px solid var(--paper-border);
+      padding: 36px 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .footer .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .profile-grid {
+        grid-template-columns: 1fr;
+      }
+      .profile-left {
+        border-right: none;
+        border-bottom: 1px solid var(--paper-border);
+        padding-right: 0;
+        padding-bottom: 24px;
+      }
+    }
+    @media (max-width: 640px) {
+      .hero-title {
+        font-size: 28px;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+      .modal-container {
+        max-height: 96vh;
+      }
+      .modal-header {
+        padding: 16px 20px;
+      }
+      .modal-body {
+        padding: 18px 20px;
+      }
+      .modal-title {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Honor Ribbon -->
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-badge">
+        <span>🏆</span>
+        <span>教育部國民及學前教育署 ‧ 苗栗縣政府教育處 獲獎認證教案專案</span>
+      </div>
+      <div>
+        <span>苗栗縣頭份市永貞國民小學 ‧ 高雄師範大學科學教育暨環境教育研究所</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-avatar">徐</div>
+        <div class="brand-text">
+          <h1>徐秉鴻老師 ‧ 卓越教案研發庫</h1>
+          <p>PING-HUNG HSU CURRICULUM PORTFOLIO</p>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#showcase" class="nav-link">教案成果</a></li>
+        <li><a href="#honors" class="nav-link">榮譽獎狀牆</a></li>
+        <li><a href="#profile" class="nav-link">名師歷程</a></li>
+        <li>
+          <a href="co-prep.html" class="btn-coprep">
+            <span>🎯</span>
+            <span>領域共備 AI 助手</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span>🌿</span>
+            <span>十二年國教素養導向 ‧ 跨領域美感與探究實作標竿</span>
+          </div>
+          <h2 class="hero-title">
+            以探究為經，跨域為緯<br>
+            從在地出發，<span>向世界開窗</span>
+          </h2>
+          <p class="hero-philosophy">
+            「每一門深刻的課程，都是為孩子打開心靈與世界的窗。從蘆竹湳的紅磚文史、孟宗竹與多肉的知足哲學，到聲光風動的科學實作——讓學習回歸生活，看見生命的感動。」
+          </p>
+          <div class="hero-tags">
+            <span class="hero-tag">🏛️ 苗栗縣教案 首獎第 1 名</span>
+            <span class="hero-tag">🛡️ 毒品防制教案 特優第 1 名</span>
+            <span class="hero-tag">🔬 全國科學探究競賽 銅獎</span>
+            <span class="hero-tag">🥇 全國科學探究 第一名指導</span>
+            <span class="hero-tag">🎨 教育部跨領域美感標竿</span>
+            <span class="hero-tag">📊 標準本位評量優選</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-card">
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-num gold" id="statTotal">18</div>
+                <div class="stat-label">主筆與指導研發教案</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num" id="statAwards">15+</div>
+                <div class="stat-label">官方獲獎與競賽榮譽</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num" id="statNational">4</div>
+                <div class="stat-label">全國科學探究競賽大獎</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num gold">100%</div>
+                <div class="stat-label">素養導向落地實踐</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase Section -->
+  <section class="showcase-section" id="showcase">
+    <div class="container">
+      <div class="section-header">
+        <h2>卓越教案成果檢索</h2>
+        <p>依據《網站內容架構.md》標準，提供跨領域、議題融入、國際文史、科學探究與評量研發等全系列教案深度研讀。</p>
+      </div>
+
+      <!-- Filters Wrapper -->
+      <div class="filters-wrapper">
+        <!-- Category Filter -->
+        <div class="filter-group">
+          <div class="filter-label">
+            <span>📂</span>
+            <span>課程核心領域分類</span>
+          </div>
+          <div class="filter-pills" id="categoryFilters">
+            <button class="filter-btn active" data-filter="all">全部教案 <span class="filter-count">18</span></button>
+            <button class="filter-btn" data-filter="cross-art">跨領域美感 <span class="filter-count">2</span></button>
+            <button class="filter-btn" data-filter="issues-life">議題融入 ‧ 生命反毒 <span class="filter-count">4</span></button>
+            <button class="filter-btn" data-filter="intl-local">國際教育 ‧ 文史走讀 <span class="filter-count">2</span></button>
+            <button class="filter-btn" data-filter="science-stream">科學探究 ‧ STREAM <span class="filter-count">8</span></button>
+            <button class="filter-btn" data-filter="assessment-digital">數位素養 ‧ 本位評量 <span class="filter-count">2</span></button>
+          </div>
+        </div>
+
+        <!-- Stage Filter -->
+        <div class="filter-group">
+          <div class="filter-label">
+            <span>🎯</span>
+            <span>適用學習階段</span>
+          </div>
+          <div class="filter-pills" id="stageFilters">
+            <button class="filter-btn active" data-stage="all">全部階段</button>
+            <button class="filter-btn" data-stage="elementary-high">國小高年級 (5-6年級)</button>
+            <button class="filter-btn" data-stage="elementary-mid">國小中高年級 (3-4年級)</button>
+            <button class="filter-btn" data-stage="junior-high">國中 / 跨階段</button>
+          </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="輸入關鍵字檢索（如：子竹嚐肉、多肉、反毒、蘆竹湳、探究、評量...）">
+          </div>
+          <div class="result-info">
+            顯示 <strong id="visibleCount">18</strong> 項教案成果
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="cards-grid" id="cardsGrid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Honors Wall & Certificate Gallery -->
+  <section class="honors-section" id="honors">
+    <div class="container">
+      <div class="section-header">
+        <h2>官方獎狀與榮譽證書藝廊</h2>
+        <p>每一張獎狀，均有教育部國教署、縣府府教字號及各大競賽主辦單位正式用印文號佐證。點擊可放大檢驗原始證書。</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Teacher Profile Section -->
+  <section class="profile-section" id="profile">
+    <div class="container">
+      <div class="profile-card">
+        <div class="profile-grid">
+          <div class="profile-left">
+            <div class="profile-avatar-lg">徐</div>
+            <h3 class="profile-name">徐秉鴻 老師</h3>
+            <p class="profile-school">苗栗縣頭份市永貞國民小學</p>
+            <div class="cred-list">
+              <div class="cred-item">🎓 國立高雄師範大學 科環所碩士</div>
+              <div class="cred-item">📜 國民小學 108 課綱教師證書</div>
+              <div class="cred-item">📜 中等學校 99 課綱教師證書</div>
+              <div class="cred-item">🌿 環境部認證環境教育人員 (112-117)</div>
+              <div class="cred-item">💻 教育部數位教學能力檢測【精熟級】</div>
+              <div class="cred-item">📐 數學 / 自然 / 社會學科知能【精熟級】</div>
+              <div class="cred-item">🎲 國中第五期【數學活動師】</div>
+              <div class="cred-item">🌟 教育部師培獎學金獲獎師資生</div>
+            </div>
+          </div>
+
+          <div class="profile-right">
+            <h3>研發特色與教育影響力</h3>
+            <p class="profile-bio">
+              秉鴻老師深耕國小自然科學、數學思辨與跨領域美感教育，長年擔任教育部美感創課計畫核心師資及地方研發團隊骨幹。擅長將日常生活現象轉化為高度可操作、高探究趣味的鷹架式課程方案。不僅多次在苗栗縣及全國教案競賽斬獲首獎與特優，更長期指導學童踏上全國科學探究舞台奪下全國第一名桂冠。
+            </p>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-title">🌸 跨領域美學創課</div>
+                <div class="skill-desc">以孟宗竹、多肉植栽結合儒學與視覺藝術，落實五感沉浸美育。</div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-title">🛡️ 批判思考與思辨</div>
+                <div class="skill-desc">設計反毒法庭與生命教育繪本思辨模組，深植自我認同防線。</div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-title">🔬 實證科學探究</div>
+                <div class="skill-desc">以 STREAM 為經緯，帶領學生進行變因控制、數據可視化與仿生建模。</div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-title">📊 標準本位評量</div>
+                <div class="skill-desc">研發生活真實情境表現任務，建立兼具信度與效度之五級規準。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Co-Prep AI Call To Action Banner -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h3>搭配使用：領域共備GO - 教師社群 AI 觀察紀錄助手</h3>
+        <p>為呼應成果教案之落地實踐，本站同步整合領域共備 AI 助手，支援課堂照片自動排版、智慧描述生成與一鍵匯出 Word/PDF 觀課報告！</p>
+      </div>
+      <div>
+        <a href="co-prep.html" class="btn-cta">
+          <span>開啟 領域共備GO</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <strong>徐秉鴻老師 ‧ 卓越教案研發成果館</strong> ｜ 苗栗縣頭份市永貞國民小學
+      </div>
+      <div>
+        © 2026 Ping-Hung Hsu. All Rights Reserved. 素養導向 ‧ 跨域探究 ‧ 卓越引領
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Deep Reader -->
+  <div class="modal-overlay" id="detailModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <button class="modal-close" id="modalClose">&times;</button>
+        <div id="modalAwardBadge" class="modal-award-badge"></div>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <div id="modalSubtitle" class="modal-subtitle"></div>
+      </div>
+
+      <div class="modal-tabs">
+        <div class="modal-tab active" data-tab="tabConcept">核心價值與理念</div>
+        <div class="modal-tab" data-tab="tabAudience">對象與素養指標</div>
+        <div class="modal-tab" data-tab="tabSteps">單元探究步驟</div>
+        <div class="modal-tab" data-tab="tabRubric">評量工具與規準</div>
+        <div class="modal-tab" data-tab="tabCitation">正式文號與檔案</div>
+      </div>
+
+      <div class="modal-body">
+        <!-- Tab 1: Concept -->
+        <div class="tab-content active" id="tabConcept">
+          <div class="detail-section">
+            <h4 class="detail-heading">教學痛點與設計初衷</h4>
+            <p id="modalProblem" class="detail-text"></p>
+          </div>
+          <div class="detail-section">
+            <h4 class="detail-heading">核心價值與創新特色</h4>
+            <p id="modalCoreValue" class="detail-text"></p>
+          </div>
+        </div>
+
+        <!-- Tab 2: Audience & Competencies -->
+        <div class="tab-content" id="tabAudience">
+          <div class="meta-box-grid">
+            <div class="meta-box">
+              <div class="meta-box-label">建議教學對象</div>
+              <div id="modalTargetGrade" class="meta-box-val"></div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-box-label">建議教學節數</div>
+              <div id="modalHours" class="meta-box-val"></div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-box-label">核心學科領域</div>
+              <div id="modalSubjects" class="meta-box-val"></div>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4 class="detail-heading">核心素養代碼對應</h4>
+            <div id="modalCompetenciesList" class="detail-text"></div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Steps -->
+        <div class="tab-content" id="tabSteps">
+          <div class="detail-section">
+            <h4 class="detail-heading">課堂實施流程時間軸</h4>
+            <div id="modalTimeline" class="step-timeline"></div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Rubrics -->
+        <div class="tab-content" id="tabRubric">
+          <div class="detail-section">
+            <h4 class="detail-heading">多元評量規準（Rubrics）</h4>
+            <div id="modalRubricContainer"></div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Citation & Files -->
+        <div class="tab-content" id="tabCitation">
+          <div class="official-citation-box">
+            <div class="citation-title">📜 正式獲獎字號與公文認證</div>
+            <div id="modalCitationText" class="citation-desc"></div>
+          </div>
+          <div class="detail-section" style="margin-top: 20px;">
+            <h4 class="detail-heading">著作權與主筆說明</h4>
+            <p id="modalAuthorInfo" class="detail-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div>
+          <button id="modalBtnCert" class="btn-cert-preview">
+            <span>🔍</span>
+            <span>檢視官方獎狀證書</span>
+          </button>
+        </div>
+        <div class="modal-action-btns">
+          <a id="modalBtnDownload" href="#" target="_blank" class="btn-download-pdf">
+            <span>📥</span>
+            <span>下載 / 線上閱讀教案 (PDF)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Overlay -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-img-wrapper">
+      <img id="lightboxImg" src="" alt="榮譽證書">
+    </div>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- Data & Script -->
+  <script>
+    // Complete Dataset of Teacher Ping-Hung Hsu's Curriculum Showcase (18 Plans)
+    const LESSON_PLANS = [
+      {
+        id: "contentment-bamboo",
+        title: "《子竹嚐肉（知足常樂）的跨域尋儒美感歷程》",
+        category: "cross-art",
+        categoryName: "跨領域美感",
+        grade: "國小高年級（5-6年級）",
+        stage: "elementary-high",
+        hours: "6 節課",
+        author: "徐秉鴻（獨著，著作分數 0.25）",
+        subjects: "語文、視覺藝術、綜合活動跨領域",
+        honor: "苗栗縣 114 學年度素養導向及融入媒體教案示例競賽【跨領域素養導向課程教案設計組】首獎（第 1 名）",
+        honorType: "first",
+        certImg: "assets/certificates/award-cross-disciplinary-first.png",
+        pdfFile: "assets/docs/contentment-bamboo-succulent-plan.pdf",
+        summary: "巧妙以在地孟宗竹及多肉植物為載體，結合儒家「知足常樂」與修身美德，引導學童透過微觀植物觀察、詩詞創作、綠色組盆與美感策展，成就一場融貫五感的生命尋儒歷程。",
+        problem: "傳統品格或經典文化教學常淪為死記背誦，學童難以產生有感的生命體悟；而自然植栽課程又往往缺乏文化與美學厚度。",
+        coreValue: "以諧音「子竹嚐肉（知足常樂）」為創意起點，將孔孟儒學中的節制與知足心境，與孟宗竹之虛心挺拔、多肉之耐旱堅韌相映照，讓學童在親手組盆、撰寫藏頭詩的跨域歷程中體認品德美感。",
+        competencies: [
+          "國-E-B3 具備感受、鑑賞與創作各類文本之美感能力。",
+          "藝-E-B3 善用多元媒材與形式進行藝術創作，體驗藝術樂趣。",
+          "綜-E-A2 探索自我特質與生活環境關係，養成良好品德習性。"
+        ],
+        steps: [
+          { title: "單元一：尋儒問道 ‧ 知足常樂", desc: "引導學生閱讀《論語》經典文句，透過「知足與欲望」天平活動，反思日常消費與心靈需求。" },
+          { title: "單元二：竹韻挺拔 ‧ 虛心藏詩", desc: "實地走讀在地孟宗竹林，觀察竹節構造與中空堅韌之生態特徵，創作竹節藏頭詩與美感書寫。" },
+          { title: "單元三：肉植生機 ‧ 巧手調土", desc: "探討多肉植物 CAM 景天酸代謝與儲水構造，親手調配顆粒介質比例，體會植物在逆境中的生存哲學。" },
+          { title: "單元四：子竹嚐肉 ‧ 策展對話", desc: "將竹器與多肉組盆合璧，進行班級微型美感盆景策展，撰寫作品自述並進行同儕互評。" }
+        ],
+        rubrics: [
+          { dim: "儒家文化詮釋", high: "能深度連結多肉與竹之特性，清晰闡釋知足常樂哲學", mid: "能描述植物特性並提及品德含意", low: "僅表面提及儒家詞句，未建立實質連結" },
+          { dim: "跨域造型美感", high: "多肉高低層次錯落有致，色彩搭配協調且盆器比例完美", mid: "完成植栽組盆，整體比例尚稱平衡", low: "植株排列雜亂，介質外溢" },
+          { dim: "自主探究省思", high: "能詳細記錄植物生理適應機制並完成深度省思日記", mid: "能按部就班完成觀察紀錄", low: "紀錄粗略，未能提出反思" }
+        ],
+        citation: "苗栗縣政府 114 年 12 月府教行字號，獲評【跨領域素養導向課程教案設計組】首獎（第 1 名），獨著著作分數 0.25。"
+      },
+      {
+        id: "anti-drug",
+        title: "《閱讀與思辨：「永」遠堅「貞」，堅守拒毒》",
+        category: "issues-life",
+        categoryName: "議題融入 ‧ 生命反毒",
+        grade: "國小高年級（5-6年級）",
+        stage: "elementary-high",
+        hours: "4 節課",
+        author: "徐秉鴻（獨著，著作分數 0.5）",
+        subjects: "健康與體育、綜合活動、語文（閱讀思辨）",
+        honor: "苗栗縣 114 年度毒品危害防制融入課程教案比賽 國小高年級組 特優（第 1 名）",
+        honorType: "first",
+        certImg: "assets/certificates/award-anti-drug-special.png",
+        pdfFile: "assets/docs/anti-drug-lesson-plan.pdf",
+        summary: "以永貞校名轉化為守護健康的教育密碼，從閱讀新興毒品偽裝案例出發，透過思辨法庭、同儕壓力情境模擬與拒絕六招，培育學生面對誘惑時的明辨力與堅毅行動力。",
+        problem: "新興毒品常偽裝成咖啡包、軟糖等零食，且傳統防毒宣導著重恐嚇後果，缺乏學生面對同儕人際壓力時的真實拒絕策略演練。",
+        coreValue: "以批判性閱讀為出發點，拆解藥物濫用背後的心理機制，賦予學生「情境決策力」與「拒絕話術工具庫」，讓拒毒真正成為一種自尊自主的健康行動。",
+        competencies: [
+          "健-E-A1 具備良好健康生活習慣，明辨危害健康之行為與誘惑。",
+          "健-E-C1 具備拒絕不良習慣之決策與實踐能力。",
+          "國-E-B1 具備理解與思辨各類文本之能力，進行客觀分析。"
+        ],
+        steps: [
+          { title: "單元一：識破偽裝 ‧ 毒品現形記", desc: "閱讀新興毒品包裝辨偽文本，利用六何法（5W1H）剖析藥頭誘騙手法與神經系統受損真相。" },
+          { title: "單元二：思辨法庭 ‧ 誘惑交叉詰問", desc: "設定「派對上好朋友遞來神奇軟糖」模擬情境，學生分飾不同角色展開價值辯論與推演。" },
+          { title: "單元三：堅守防線 ‧ 拒絕策略六招", desc: "分組演練「堅持拒絕、苦肉計、轉移話題、找藉口、反客為主、走為上策」六大實戰演練。" },
+          { title: "單元四：永遠堅貞 ‧ 宣誓同盟行動", desc: "製作個人拒毒防身錦囊卡，並以大帶小向中年級學弟妹進行防毒辨偽微宣講。" }
+        ],
+        rubrics: [
+          { dim: "文本思辨深度", high: "能精準指出偽裝盲點與心理控制手法，論據客觀嚴謹", mid: "能識別基本毒品偽裝並提出合理懷疑", low: "僅能複述防毒口號" },
+          { dim: "拒絕溝通情境表現", high: "在高度同儕壓力情境中仍能自然、堅決地運用策略脫身", mid: "能說出拒絕台詞，但肢體語言略顯生硬", low: "面對同儕追問時無法堅持立場" },
+          { dim: "健康自我效能", high: "能明確擬定面對誘惑時的具體求助清單與自我防禦機制", mid: "能說出基本的求助專線", low: "求助管道觀念模糊" }
+        ],
+        citation: "苗栗縣政府 114 年度毒品危害防制融入課程教案比賽，榮獲國小高年級組【特優】（全縣第一名），獨著著作分數 0.5。"
+      },
+      {
+        id: "succulent-stream",
+        title: "《「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國小中高年級（4-6年級）",
+        stage: "elementary-high",
+        hours: "8 節課",
+        author: "徐秉鴻（第一作者）、陳慈怡",
+        subjects: "自然科學、科技、工程、藝術、數學 (STREAM)",
+        honor: "2026 全國科學探究競賽「這樣教我就懂」 教師組 銅獎（全國第 3 名）",
+        honorType: "national",
+        certImg: "assets/certificates/award-science-2026-bronze.png",
+        pdfFile: "assets/docs/contentment-bamboo-succulent-plan.pdf",
+        summary: "融入 STREAM 跨學科精神，帶領學童針對多肉植物在不同介質顆粒比例下的水分蒸散速率、氣孔開閉規律展開科學量測實驗，並進一步製作智慧排水微盆景。",
+        problem: "小學自然課植物單元常僅止於外觀形態觀察，學生缺乏定量實驗設計、控制變因操作與跨學科工程應用的整合機會。",
+        coreValue: "以科學量測（Science）、介質吸水率數學統計（Math）、3D列印透氣花器工程（Engineering）及生活美學（Art）交織，啟發學生真探究、真解決問題的科學家精神。",
+        competencies: [
+          "自-E-A1 保持對自然現象的好奇心，能從中發現問題並提出探究假說。",
+          "自-E-A2 規劃並執行簡單的變因控制實驗，並以客觀數據驗證推論。",
+          "數-E-C2 具備繪製折線圖並解讀數據趨勢之能力。"
+        ],
+        steps: [
+          { title: "步驟一：提出假說 ‧ 介質水分子去哪了？", desc: "引導觀察多肉肥厚葉片，提出「赤玉土、蛭石、泥炭土不同比例如何影響水分蒸發速率？」研究問題。" },
+          { title: "步驟二：變因控制 ‧ 精密重力量測實驗", desc: "固定日照、溫度與初始澆水量，使用精密電子天平每 12 小時連續記錄 7 天重量衰減數據。" },
+          { title: "步驟三：數學建模 ‧ 繪製失水折線圖", desc: "將數據輸入試算表，計算蒸發百分比並分析顆粒孔隙率與透氣保水曲線。" },
+          { title: "步驟四：STREAM 工程 ‧ 打造最適盆景", desc: "根據實驗結論調配黃金介質，並設計兼顧通風美感的盆栽，發表科學壁報。" }
+        ],
+        rubrics: [
+          { dim: "科學假說與變因控制", high: "明確界定操縱/控制/應變變因，實驗設計嚴謹無漏洞", mid: "能識別主要變因，但部分環境干擾未完全控制", low: "變因混淆，缺乏控制組對照" },
+          { dim: "數據可視化與分析", high: "精確繪製圖表並自數據中發現非線性蒸散規律", mid: "圖表繪製正確，能看出高低差異", low: "數據漏失，圖表標籤缺漏" },
+          { dim: "STREAM 整合應用", high: "能將科學實驗數據完美轉化為園藝工程實際改良方案", mid: "能提出盆栽改善建議", low: "未將實驗結果用於實踐" }
+        ],
+        citation: "教育部國民及學前教育署 臺教國署高字第 1150025420 號，2026 年科學探究競賽教師組【銅獎】（全國第三名）。"
+      },
+      {
+        id: "happy-formula",
+        title: "《快樂的祕密配方——從閱讀中認識情緒、學會感恩與助人》",
+        category: "issues-life",
+        categoryName: "議題融入 ‧ 生命反毒",
+        grade: "國小中年級（3-4年級）",
+        stage: "elementary-mid",
+        hours: "4 節課",
+        author: "徐秉鴻（獨著，著作分數 0.4）",
+        subjects: "生命教育議題、語文、綜合活動",
+        honor: "苗栗縣 114 年度生命教育議題融入課程教案示例徵件計畫 優等（送件特優/審定優等）",
+        honorType: "first",
+        certImg: "assets/certificates/award-life-edu-happy-formula.png",
+        pdfFile: "assets/docs/happy-formula-lesson-plan.pdf",
+        summary: "針對國小學童常面臨的情緒波動與人際挫折，以優質繪本為引線，帶領孩子調配自己的「快樂情緒配方」，透過每日感恩小卡與班級互助存摺，落實正向心理學與生命關懷。",
+        problem: "中年級學童處於同儕社交關鍵期，容易因瑣事產生挫折或攻擊性情緒，缺乏自我情緒調節與同理他人的有效策略。",
+        coreValue: "以 SEL（社會情緒學習）為架構，將抽象的情緒覺察化為具象的「情緒調色盤」與「感恩存摺」，打造充滿心理安全感的班級生命共同體。",
+        competencies: [
+          "綜-E-A1 認識自我情緒，發展調適情緒與因應挫折之能力。",
+          "國-E-A2 透過閱讀理解文本所傳遞之生命情感與人際哲理。"
+        ],
+        steps: [
+          { title: "單元一：情緒調色盤 ‧ 繪本心靈漫遊", desc: "導讀經典繪本，運用情緒溫度計引導學童辨認怒氣、焦慮、失落與喜悅的身體反應。" },
+          { title: "單元二：秘密配方 ‧ 挫折急救箱", desc: "分組探討如何「轉移注意力、深呼吸、自我對話」，每人調製一瓶專屬的心情平靜魔法瓶。" },
+          { title: "單元三：感恩存摺 ‧ 看見身邊的美好", desc: "引導每日記錄三件值得感恩的人事物，從家人、師長到校園打掃志工，激發感恩心。" },
+          { title: "單元四：利他行動 ‧ 班級微光天使", desc: "進行秘密守護天使行動，主動為需要幫助的同學送上一張溫暖鼓勵卡。" }
+        ],
+        rubrics: [
+          { dim: "情緒覺察精準度", high: "能敏銳且具體地說出身心感受與背後引發原因", mid: "能識別基本喜怒哀樂情緒", low: "無法清楚表達自己的情緒狀態" },
+          { dim: "正向感恩實踐", high: "主動持續記錄感恩日記，並主動對身邊的人表達致謝", mid: "在指引下能完成感恩書寫", low: "敷衍應付，缺乏真誠反思" }
+        ],
+        citation: "苗栗縣政府 114 年度生命教育議題融入課程教案示例徵選，榮獲【優等】（著作分數 0.4）。"
+      },
+      {
+        id: "who-we-are",
+        title: "《我，是誰？我們，是誰？》",
+        category: "issues-life",
+        categoryName: "議題融入 ‧ 生命反毒",
+        grade: "國小高年級（5-6年級）",
+        stage: "elementary-high",
+        hours: "4 節課",
+        author: "徐秉鴻（獨著，著作分數 0.4）",
+        subjects: "生命教育、社會、綜合活動",
+        honor: "苗栗縣 114 年度生命教育議題融入課程教案示例徵件計畫 優等",
+        honorType: "first",
+        certImg: "assets/certificates/award-life-edu-who-we-are.png",
+        pdfFile: "assets/docs/who-we-are-lesson-plan.pdf",
+        summary: "引導高年級學生在青春期萌芽階段探索「個體獨特性」與「群體包容度」，反思偏見與貼標籤現象，建立自信自尊並營造同理溫暖的班級生命共同體。",
+        problem: "高年級學生即將邁入青春期，常面臨同儕認同焦慮、小團體排他現象與外貌或學業標籤化的心理困境。",
+        coreValue: "透過哲學探究對話，帶領學生撕去被賦予的刻板標籤，認識生命的多樣性與尊嚴，學會在肯定自我的同時欣賞與接納他人的不同。",
+        competencies: [
+          "綜-E-C2 尊重與關懷他人，積極參與群體生活並接納多元觀點。",
+          "社-E-C3 具備人權保障意識，消除生活中的偏見與歧視。"
+        ],
+        steps: [
+          { title: "單元一：看見獨一無二的我", desc: "繪製「個人自畫像與生命光譜」，找出自己未被看見的長處與特色。" },
+          { title: "單元二：撕去標籤 ‧ 破除刻板印象", desc: "體驗「便利貼標籤活動」，體會被定義時的感受，展開同理對話。" },
+          { title: "單元三：遇見多樣的我們", desc: "透過情境討論不同特質學生的處境，建立友善接納的班級界線。" },
+          { title: "單元四：生命交織 ‧ 班級生命之樹", desc: "每位學生在生命之樹貼上自己的樹葉與承諾，象徵共同繁茂生長。" }
+        ],
+        rubrics: [
+          { dim: "自我探索深度", high: "能真誠且具深度地剖析內在特質與自我期許", mid: "能陳述外在興趣與基本優點", low: "自我描述流於表面" },
+          { dim: "包容同理實踐", high: "主動維護他人權益並能站出來抵制排擠現象", mid: "能配合班級友善公約", low: "偶有盲從排擠同儕之言語" }
+        ],
+        citation: "苗栗縣政府 114 年度生命教育教案示例徵選，榮獲【優等】（著作分數 0.4）。"
+      },
+      {
+        id: "luzhunan-international",
+        title: "《紅磚窗外有世界：從蘆竹湳古厝看全球文化永續》",
+        category: "intl-local",
+        categoryName: "國際教育 ‧ 文史走讀",
+        grade: "國小中高年級（4-6年級）",
+        stage: "elementary-high",
+        hours: "6 節課",
+        author: "徐秉鴻（主筆）、陳仁星、林威駿",
+        subjects: "國際教育、社會領域、校本在地文史、SDGs 11",
+        honor: "苗栗縣 114 學年度「國際教育優良課程方案徵選」 佳作",
+        honorType: "national",
+        certImg: "assets/certificates/award-international-luzhunan.png",
+        pdfFile: "assets/docs/luzhunan-international-plan.pdf",
+        summary: "立足於苗栗頭份三百年歷史的蘆竹湳紅磚古厝，對比全球磚造古蹟文資保存（如英國倫敦紅磚工廠轉型、荷蘭古運河磚屋），啟發孩子「在地全球化（Glocal）」的文化永續胸襟。",
+        problem: "鄉土文化教育常僅限於封閉式在地導覽，學童容易覺得老舊無趣；缺乏與當代全球性議題（如 SDGs 文化資產保存）的共振與對話。",
+        coreValue: "以「紅磚古厝」為共通的建築語言，讓孩子從自家鄉村走上國際舞台，理解文化保存不分國界，培養胸懷全球的公民素養。",
+        competencies: [
+          "社-E-B3 欣賞多元文化與歷史資產，體認文化資產保存之重要性。",
+          "國-E-C3 具備國際理解與全球公民意識，關心人類永續發展議題。"
+        ],
+        steps: [
+          { title: "單元一：走讀蘆竹湳 ‧ 觸摸紅磚記憶", desc: "走訪頭份在地三百年古厝，調查古法磚瓦構造與村落歷史變遷。" },
+          { title: "單元二：窗外看世界 ‧ 磚造文資地圖", desc: "探索英國紅磚工廠文化園區、荷蘭阿姆斯特丹磚屋之保存活化經驗。" },
+          { title: "單元三：SDGs 對話 ‧ 永續城鄉新提案", desc: "小組討論「如果我是蘆竹湳策展人」，提出青年返鄉與文資創生計畫。" },
+          { title: "單元四：雙語行銷 ‧ 在地故事向外說", desc: "製作中英雙語紅磚故事導覽明信片，向國際友人介紹台灣在地美學。" }
+        ],
+        rubrics: [
+          { dim: "在地文史理解", high: "能精準辨析傳統磚瓦工藝特色並詳述聚落歷史脈絡", mid: "能說出蘆竹湳古厝的大致歷史", low: "對在地文史認識不清" },
+          { dim: "全球視野連結", high: "能主動比較不同國家文資保存作法並提出具體創生見解", mid: "能列舉國際案例", low: "缺乏國際文資案例概念" }
+        ],
+        citation: "苗栗縣政府 114 學年度國際教育優良課程方案徵選，榮獲【佳作】認證。"
+      },
+      {
+        id: "digital-brick-window",
+        title: "《紅磚牆外的世界窗：跨文化製版×詩畫共創×數位布展》",
+        category: "assessment-digital",
+        categoryName: "數位素養 ‧ 本位評量",
+        grade: "國小高年級（5-6年級）",
+        stage: "elementary-high",
+        hours: "6 節課",
+        author: "徐秉鴻",
+        subjects: "數位學習、因材網、視覺藝術跨域、資訊科技",
+        honor: "115 年教育部因材網數位學習優良教案競賽（2026 送件方案）",
+        honorType: "national",
+        certImg: "assets/certificates/cert-digital-teaching-mastery.png",
+        pdfFile: "assets/docs/digital-brick-window-plan.pdf",
+        summary: "善用教育部「因材網」平台任務自主學習，將蘆竹湳紅磚窗櫺紋樣進行版畫製版印製，並結合雙語詩詞共創，最後在線上虛擬 3D 展覽館進行數位布展與跨校導覽。",
+        problem: "數位教學常淪為單純看影片填單，缺乏與實體藝術手作的跨界融合，亦缺乏學生作品公開策展的成就感驅動力。",
+        coreValue: "融合因材網任務導向自主學習（四學：自學、組學、互學、導學），將鄉土傳統版畫數位轉譯為線上 3D 展覽，展現數位科技賦能美感教學之極致。",
+        competencies: [
+          "資-E-A2 具備運用數位科技進行自主學習與線上協作之習慣。",
+          "藝-E-B3 跨媒介整合實體藝術媒材與數位工具進行創作展演。"
+        ],
+        steps: [
+          { title: "步驟一：因材網自學 ‧ 探索窗櫺幾何", desc: "登入因材網完成傳統建築幾何與對稱之微學習任務與自我檢核。" },
+          { title: "步驟二：版畫印製 ‧ 刀尖上的磚紋", desc: "將數位採集之窗花轉印至橡膠版，進行凹凸版刻製與滾墨套印實作。" },
+          { title: "步驟三：跨域詩畫 ‧ 數位音訊錄製", desc: "為版畫創作雙語短詩，並錄製中英語音導覽 QR Code 嵌入作品。" },
+          { title: "步驟四：虛擬策展 ‧ 3D 數位美術館", desc: "將版畫拍照去背上傳至線上展廳，策劃班級虛擬國際文化交流展。" }
+        ],
+        rubrics: [
+          { dim: "數位自學投入度", high: "在因材網自主完成所有節點任務且檢核全數精熟", mid: "按時完成平台任務", low: "需多次催促始完成登入" },
+          { dim: "數位實體融合創課", high: "版畫精緻、錄音導覽清晰，線上展覽介面排版優美動人", mid: "能完成數位展品上架", low: "數位產出檔案格式錯誤" }
+        ],
+        citation: "115 年教育部因材網數位學習優良教案競賽參選作品，苗栗縣永貞國小推薦。"
+      },
+      {
+        id: "grad-trip-assessment",
+        title: "《畢旅計算－標準本位評量示例》",
+        category: "assessment-digital",
+        categoryName: "數位素養 ‧ 本位評量",
+        grade: "國小六年級",
+        stage: "elementary-high",
+        hours: "3 節課（表現任務評量）",
+        author: "徐秉鴻（獨著，著作分數 0.3）",
+        subjects: "數學領域（素養導向標準本位評量研發）",
+        honor: "苗栗縣 114 學年度素養導向優良試題與標準本位評量示例競賽 優選",
+        honorType: "first",
+        certImg: "assets/certificates/award-math-standard-assessment.png",
+        pdfFile: "assets/docs/grad-trip-assessment-plan.pdf",
+        summary: "以六年級最期待的「畢業旅行預算規劃與行程時間最佳化」為真實生活情境任務，建置標準本位評量規準（A/B/C/D/E 五等級），精準評量學生在小數運算、統計圖表應用與生活決策素養。",
+        problem: "傳統數學紙筆測驗偏重繁複計算速度，無法如實評估學生在面對真實生活複雜限制條件下的建模、推理與最佳化決策能力。",
+        coreValue: "嚴格參照國家教育研究院「標準本位評量（SBAS）」架構，以學生高度共鳴的生活事件為載體，建立透明清晰的等級表現描述，引導差異化評估。",
+        competencies: [
+          "數-E-A2 具備分析與處理日常生活情境中數量關係之能力。",
+          "數-E-C2 具備運用圖表數據進行理性溝通與方案評估之素養。"
+        ],
+        steps: [
+          { title: "任務一：情境解讀與預算上限", desc: "閱讀畢旅三條路線之遊覽車租金、門票團體折價與膳宿餐飲費用表。" },
+          { title: "任務二：多目標決策優化", desc: "在有限人均預算與固定活動時限下，計算各景點停頓最佳時間分配。" },
+          { title: "任務三：撰寫最佳規劃報告書", desc: "列出詳細算式步驟，並撰寫一頁式決策理由向班級代表大會提案。" }
+        ],
+        rubrics: [
+          { dim: "A 等級（優秀表現）", high: "能完全無誤列出所有約束條件算式，精準計算最省預算與最佳時間配比，並能提出風險備案", mid: "-", low: "-" },
+          { dim: "B 等級（良好表現）", high: "能列出完整算式並得出正確答案，計算過程條理分明", mid: "-", low: "-" },
+          { dim: "C 等級（基礎表現）", high: "能理解基本預算限制並完成大部分四則運算，但時間安排略有重疊", mid: "-", low: "-" }
+        ],
+        citation: "苗栗縣政府 114 學年度素養導向試題與標準本位評量競賽，榮獲六年級數學領域【優選】，著作分數 0.3。"
+      },
+      {
+        id: "math-aesthetics",
+        title: "《美數 ‧ 數美 — 幾何美學》跨領域美感創課方案",
+        category: "cross-art",
+        categoryName: "跨領域美感",
+        grade: "國小高年級（5-6年級）",
+        stage: "elementary-high",
+        hours: "6 節課",
+        author: "徐秉鴻",
+        subjects: "數學領域 × 視覺藝術",
+        honor: "教育部跨領域美感教育卓越領航計畫／永貞國小標竿創課方案（4.2 模組）",
+        honorType: "national",
+        certImg: "assets/certificates/cert-math-mastery.png",
+        pdfFile: "assets/docs/math-aesthetics-plan.pdf",
+        summary: "將數學幾何對稱、黃金分割、泰森多邊形與彭羅斯拼圖融入版畫與陶藝創作，讓抽象的幾何定理化為觸手可及的結構之美。",
+        problem: "學生普遍認為幾何只有冷硬的角度與面積公式，對數學產生畏懼與疏離；藝術創作則缺乏理性幾何律動感。",
+        coreValue: "「數中有美，美中有數」。透過雙向融通，讓孩子用幾何的眼光看見生活中的對稱秩序，用美感的心靈體會數學規律之和諧。",
+        competencies: [
+          "數-E-B3 具備感受幾何形體在生活環境與藝術品中對稱美感之素養。",
+          "藝-E-A1 善用點線面及幾何規律進行視覺造型實驗與創作。"
+        ],
+        steps: [
+          { title: "單元一：自然之尺 ‧ 尋找黃金比例", desc: "在向日葵花盤、松果螺旋與貝殼中測量斐波那契數列與黃金螺旋。" },
+          { title: "單元二：幾何鑲嵌 ‧ 艾雪密碼解謎", desc: "探討正多邊形平面密鋪原理，繪製無縫鑲嵌的幾何幻獸圖紋。" },
+          { title: "單元三：立體透視 ‧ 幾何紙藝雕塑", desc: "應用正多面體展開圖原理，親手裁切黏合三維幾何立體光影燈罩。" }
+        ],
+        rubrics: [
+          { dim: "幾何規律理解", high: "能精準計算幾何內角度數並正確推導平面密鋪條件", mid: "能繪製對稱圖形", low: "幾何計算有明顯偏差" },
+          { dim: "藝術媒材轉化", high: "光影立體燈罩結構精巧堅固，光線透射效果具強烈視覺張力", mid: "能完成立體紙藝成型", low: "結構鬆散無法成型" }
+        ],
+        citation: "教育部跨領域美感教育卓越領航計畫 114 學年度標竿學校成果作品。"
+      },
+      {
+        id: "green-magic-architecture",
+        title: "《大自然的綠色魔法、會呼吸的永續建築》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國小高年級",
+        stage: "elementary-high",
+        hours: "5 節課",
+        author: "徐秉鴻",
+        subjects: "環境教育、建築仿生學、自然科學",
+        honor: "115 年度教育部愛學網系列競賽活動 - 教師創意教案（2026 送件）",
+        honorType: "national",
+        certImg: "assets/certificates/cert-env-officer.jpg",
+        pdfFile: "assets/docs/green-magic-architecture-plan.pdf",
+        summary: "觀察蜂窩、白蟻丘與蘆竹湳古厝厚土牆的自然熱對流機制，引導學生親手搭建微型風洞與測溫箱，探討當代綠建築的被動式節能設計原理。",
+        problem: "氣候變遷與淨零排碳概念常過於宏大抽象，學生難以將課堂所學與日常生活居家的遮陽、通風做直接連結。",
+        coreValue: "結合環境部環境教育人員專業背景，以仿生工程為核心，讓孩子看見大自然早已設計好的節能智慧，激發小小永續建築師熱情。",
+        competencies: [
+          "自-E-B2 能利用自然界熱傳播（傳導、對流、輻射）原理改善生活空間。",
+          "環-E-C1 具備氣候變遷因應素養，於日常生活中實踐淨零綠生活。"
+        ],
+        steps: [
+          { title: "步驟一：仿生偵探 ‧ 誰建造了空調城堡？", desc: "探討非洲白蟻丘百米煙囪效應與自然通風冷卻神經。" },
+          { title: "步驟二：風洞模型 ‧ 測量室內溫度梯度", desc: "動手以瓦楞紙與壓克力板製作微型房屋，加裝數位溫度計比較有無通風天窗之降溫差異。" },
+          { title: "步驟三：綠色藍圖 ‧ 永續微住宅設計展", desc: "繪製加入雨水回收、綠屋頂與遮陽板的綠色未來校園模型。" }
+        ],
+        rubrics: [
+          { dim: "熱流實驗數據精確度", high: "能嚴格控制熱源距離並精確讀取紀錄溫度變化曲線", mid: "能完成測溫紀錄", low: "實驗測量誤差過大" },
+          { dim: "仿生節能整合設計", high: "模型充分整合兩種以上仿生機制且實測降溫達 3 度以上", mid: "具備基本被動節能設計", low: "純外觀裝飾無節能考量" }
+        ],
+        citation: "115 年度教育部愛學網系列競賽活動教師創意教案送件成果。"
+      },
+      {
+        id: "water-magic-lab",
+        title: "《水的魔法實驗室—探索水的三態與生活環境奧秘》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國小中高年級（3-5年級）",
+        stage: "elementary-mid",
+        hours: "4 節課",
+        author: "徐秉鴻",
+        subjects: "自然科學領域（物態變化）",
+        honor: "2025 全國科學探究競賽「這樣教我就懂」 教師組 入選",
+        honorType: "national",
+        certImg: "assets/certificates/award-science-2025-selected.jpg",
+        pdfFile: "assets/docs/water-magic-lab-plan.pdf",
+        summary: "透過生活周遭的冰晶、水蒸氣與凝結現象，設計具高度引導性的「科學魔術」探索單元，帶領學生以探究流程解鎖水三態的相變奧秘。",
+        problem: "三態變化常被簡化為名詞背誦，學生難以直觀理解水分子在吸放熱過程中的微觀動能與巨觀相變關聯。",
+        coreValue: "以「魔術破解」為主線情境，結合雲霧製造機實作，激發學童對日常物質微觀科學的旺盛求知慾。",
+        competencies: ["自-E-A1 對自然物態轉變保持好奇心", "自-E-B1 能運用科學辭彙精確描述實驗觀察現象"],
+        steps: [
+          { title: "單元一：瓶子裡的雲霧魔術", desc: "利用保特瓶加壓注氣與瞬間洩壓，觀察氣體膨脹吸熱製造白雲現象。" },
+          { title: "單元二：冰塊釣魚與鹽的吸熱", desc: "利用鹽加冰塊降溫至零下 10 度的急凍實驗，探究凝固點沉降原理。" }
+        ],
+        rubrics: [
+          { dim: "探究觀察紀錄", high: "詳細描繪凝結核與露點溫度關係，繪製微觀分子示意圖", mid: "能記錄主要實驗結果", low: "紀錄不全" }
+        ],
+        citation: "2025 全國科學探究競賽－這樣教我就懂，榮獲教師組【入選】（字第 114B001 號）。"
+      },
+      {
+        id: "sound-miracle",
+        title: "《聲音真奇妙》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國小中高年級",
+        stage: "elementary-mid",
+        hours: "4 節課",
+        author: "徐秉鴻（第一作者）、林倍如",
+        subjects: "自然科學領域（聲學物理探究）",
+        honor: "2023 全國科學探究競賽「這樣教我就懂」 教師組 佳作",
+        honorType: "national",
+        certImg: "assets/certificates/award-science-2023-sound.jpg",
+        pdfFile: "",
+        summary: "利用自製雷射振動鏡與不同共振管，將肉眼看不見的聲音振動化為動態克拉尼幾何圖形，引導學生親眼看見聲音的頻率與波長。",
+        problem: "聲波是無形的縱波，小學課堂往往只能聽其聲而不可視，導致學生難以理解振幅與頻率的物理意義。",
+        coreValue: "「讓聲音被看見！」利用雷射光束照射在氣球皮反射鏡上的光斑軌跡，將聲波視覺化，引領學童親身驗證共振原理。",
+        competencies: ["自-E-A2 規劃聲音傳播與共振探究", "自-E-B3 欣賞音波圖案中的物理幾何美感"],
+        steps: [
+          { title: "單元一：看得見的音符", desc: "吹奏不同頻率笛子，觀察雷射光斑在牆上繪出的美麗李薩如幾何圖形。" },
+          { title: "單元二：克拉尼共振沙盤", desc: "在金屬共振板上撒細沙，探討音頻高低與沙紋節線圖形變化規律。" }
+        ],
+        rubrics: [
+          { dim: "聲學原理掌握", high: "能清楚論證音調與頻率、響度與振幅之對應關係", mid: "能識別高低音與震動快慢", low: "觀念混淆" }
+        ],
+        citation: "教育部國民及學前教育署 臺教國署高字第 1120021058 號，佳作獎狀。"
+      },
+      {
+        id: "wind-truth",
+        title: "《看不見的真相—「風」》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國小中高年級",
+        stage: "elementary-mid",
+        hours: "4 節課",
+        author: "陳宣融、徐秉鴻",
+        subjects: "自然科學領域（大氣科學流體）",
+        honor: "2023 全國科學探究競賽「這樣教我就懂」 教師組 佳作",
+        honorType: "national",
+        certImg: "assets/certificates/award-science-2023-wind.jpg",
+        pdfFile: "",
+        summary: "探討氣壓差與熱對流如何造就風的流動，學生運用自製風向風速計與流場可視化煙霧箱進行空氣動力學實驗。",
+        problem: "風看不見也摸不著，孩子常誤以為風是樹在搖晃所產生的，缺乏氣壓梯度力的物理概念。",
+        coreValue: "用煙霧流場箱呈現熱升冷降的環流機制，讓氣壓差概念具體形象化，奠定氣象學探究基礎。",
+        competencies: ["自-E-A1 探究大氣對流現象", "自-E-A2 設計流體變因控制實驗"],
+        steps: [
+          { title: "單元一：煙霧對流箱", desc: "箱內一側放置冰塊、一側放置蠟燭，點燃線香觀察煙霧在冷熱源間的水平流動循環。" },
+          { title: "單元二：校園風場微氣候探勘", desc: "手持自製測風儀，測量穿堂風、操場中央與樹蔭下的風向風速差異。" }
+        ],
+        rubrics: [
+          { dim: "對流機制闡釋", high: "能完整說明冷熱不均導致氣壓差、進而引發空氣水平流動之完整鏈結", mid: "知道熱空氣上升冷空氣下降", low: "無法說明風的成因" }
+        ],
+        citation: "教育部國民及學前教育署 臺教國署高字第 1120021058 號，佳作獎狀。"
+      },
+      {
+        id: "precious-water",
+        title: "《寶貴的「水」》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國小中高年級",
+        stage: "elementary-mid",
+        hours: "4 節課",
+        author: "余青黛、徐秉鴻",
+        subjects: "自然科學、環境永續",
+        honor: "2023 全國科學探究競賽「這樣教我就懂」 教師組 入選",
+        honorType: "national",
+        certImg: "assets/certificates/award-science-2023-water.jpg",
+        pdfFile: "",
+        summary: "結合全球水資源匱乏危機與簡易濾水過濾器製作，透過濁度測量與活性碳吸附探究，啟發節水與水質保護環境意識。",
+        problem: "台灣降雨充沛但常面臨蓄水不足之苦，學童缺乏生活水處理成本與淨水原理之真實體認。",
+        coreValue: "從泥水淨化出發，分層測試砂石、木炭與棉花的過濾極限，連結 SDGs 6 乾淨水與衛生。",
+        competencies: ["自-E-A2 執行混合物分離與過濾實驗", "環-E-C1 珍惜水資源並落實日常節水行動"],
+        steps: [
+          { title: "單元一：自製分層過濾塔", desc: "由大至小填裝碎石、粗砂、細砂、活性碳，測試重力滲透淨化濁水效果。" },
+          { title: "單元二：水質檢驗與酸鹼測定", desc: "運用廣用試紙與 TDS 檢測筆，測量過濾前後水質數值變化。" }
+        ],
+        rubrics: [
+          { dim: "過濾原理應用", high: "清楚解釋孔隙物理攔截與活性碳化學吸附之不同機制", mid: "能搭建過濾裝置", low: "填裝順序倒置" }
+        ],
+        citation: "2023 全國科學探究競賽大會入選證明（字第 112B001 號）。"
+      },
+      {
+        id: "plant-stem-bionics",
+        title: "《運用仿生學進行 STEM 探究課程—以植物莖為例》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國中／國小高年級",
+        stage: "junior-high",
+        hours: "6 節課",
+        author: "徐秉鴻",
+        subjects: "STEM 領域、仿生學材料工程",
+        honor: "2022 全國科學探究競賽「這樣教我就懂」 教師組 入選",
+        honorType: "national",
+        certImg: "assets/certificates/award-science-2022-bionics.jpg",
+        pdfFile: "",
+        summary: "解析植物莖中維管束的力學支撐結構，並指導學生仿照植物莖內部空心結構，利用瓦楞紙與輕量材質製作高承重抗震建築模型。",
+        problem: "生物解剖觀察常與工程結構力學脫節，學生未能體悟生物演化對現代工程設計的啟發意義。",
+        coreValue: "以「大自然是最頂尖的工程師」為核心，帶領學生從微觀顯微切片跨越至宏觀結構承重抗壓測試。",
+        competencies: ["自-J-A2 結合科學原理與工程實作解決問題", "生-J-B2 探索生物體結構與功能的演化適應"],
+        steps: [
+          { title: "單元一：顯微鏡下的植物骨架", desc: "切片觀察雙子葉植物環狀維管束與單子葉植物散生維管束之微觀力學排列。" },
+          { title: "單元二：仿生紙筒抗壓負重測試", desc: "模擬空心竹節與蜂巢構造，製作輕質紙筒進行加壓負重破壞實驗。" }
+        ],
+        rubrics: [
+          { dim: "仿生建模創新度", high: "模型結構輕巧且承重自重比突破 50 倍以上，具高度工程參考價值", mid: "完成仿生紙結構測試", low: "承重測試崩塌過早" }
+        ],
+        citation: "2022 全國科學探究競賽－這樣教我就懂，榮獲教師組【入選】。"
+      },
+      {
+        id: "nature-teacher-stem",
+        title: "《以大自然為師—探索與利用植物莖結構》",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國中／高中教育階段",
+        stage: "junior-high",
+        hours: "6 節課",
+        author: "徐秉鴻",
+        subjects: "自然科學領域（新課綱探究與實作）",
+        honor: "國立高雄師範大學 111 學年度《新課綱實務課程》教案比賽 優等",
+        honorType: "first",
+        certImg: "assets/certificates/award-nknu-plant-stem.jpg",
+        pdfFile: "",
+        summary: "系統化實施 108 課綱探究與實作四大歷程：發現問題、規劃與研究、論證與建模、表達與分享，榮獲高師大實務教案比賽優等。",
+        problem: "新課綱探究與實作強調以學生為中心，但師生常因缺乏可依循之論證鷹架而迷失在活動枝節中。",
+        coreValue: "建立清晰之 CER（Claim, Evidence, Reasoning）論證框架，完整示範探究與實作在高中職與中學現場的標準範式。",
+        competencies: ["自-U-A2 規劃探究架構並執行跨科實驗", "自-U-C2 撰寫結構嚴謹之科學研究報告"],
+        steps: [
+          { title: "歷程一：發現現象與提出假說", desc: "引導學生觀察強風下禾本科植物為何能彎曲而不折斷。" },
+          { title: "歷程二：材料力學定量量測", desc: "使用拉力計量測不同木質化程度莖枝之彈性係數與抗彎剛度。" }
+        ],
+        rubrics: [
+          { dim: "CER 論證完整性", high: "主張明確、證據充分定量，推理邏輯滴水不漏", mid: "具備主張與證據，但推理略顯跳躍", low: "僅列述觀點無證據支撐" }
+        ],
+        citation: "國立高雄師範大學 111 學年度新課綱實務課程教案競賽，榮獲【優等】獎狀。"
+      },
+      {
+        id: "human-rights-observatory",
+        title: "《「人」「性」觀測站》",
+        category: "issues-life",
+        categoryName: "議題融入 ‧ 生命反毒",
+        grade: "國中／高中教育階段",
+        stage: "junior-high",
+        hours: "5 節課",
+        author: "徐秉鴻、陳宣融、余青黛",
+        subjects: "人權教育、性別平等、公民思辨",
+        honor: "教育部 111-112 年度「人權教育教案徵件競賽」國高中教育組 佳作",
+        honorType: "national",
+        certImg: "assets/certificates/award-human-rights.jpg",
+        pdfFile: "",
+        summary: "從日常生活中的微歧視（Microaggression）與性別偏見切入，引導青少年辨析權力結構，並共同制定具體的人權友善校園準則。",
+        problem: "青少年常誤把帶有性別或特質歧視的言語當作「開玩笑」，缺乏同理他人感受與反思主流文化霸權的能力。",
+        coreValue: "將抽象人權公約落地為「微歧視雷達」，引導學生學會以尊重、平等、開放的心胸與不同特質的人共處。",
+        competencies: ["人-J-C1 理解人權的核心價值與普遍性", "性-J-C2 破除性別刻板印象與情感溝通障礙"],
+        steps: [
+          { title: "單元一：微歧視雷達出動", desc: "觀看校園日常短劇，辨識看似無意卻傷人的言語霸凌與標籤化行為。" },
+          { title: "單元二：權力十字路口", desc: "透過特權散步（Privilege Walk）體驗，反思社會結構給予不同身分者的隱形優勢與阻礙。" }
+        ],
+        rubrics: [
+          { dim: "人權同理反思", high: "能深刻自我省思過往言行盲點，並提出具建設性的修復方案", mid: "能指出劇中不當言行", low: "仍抱持「這只是玩笑」心態" }
+        ],
+        citation: "教育部國民及學前教育署 111-112 年度人權教育教案競賽，國高中教育組【佳作】。"
+      },
+      {
+        id: "banana-stem-first",
+        title: "《香蕉假莖結構的探究及在生活應用上的創作》（指導獲獎）",
+        category: "science-stream",
+        categoryName: "科學探究 ‧ STREAM",
+        grade: "國中組（學生探究）",
+        stage: "junior-high",
+        hours: "指導歷程 3 個月",
+        author: "徐秉鴻、胡馨方（指導老師）",
+        subjects: "自然科學、仿生材料工程",
+        honor: "2022 全國科學探究競賽「這樣教我就懂」 國中組 第一名（全國冠軍 指導老師）",
+        honorType: "national-champ",
+        certImg: "assets/certificates/award-science-2022-banana-first.jpg",
+        pdfFile: "",
+        summary: "徐秉鴻老師於普門中學時期悉心指導國中學生深入探究香蕉假莖的多孔力學結構與抗壓耐震特性，並創作出環保生活應用模型，斬獲全國國中組第一名桂冠！",
+        problem: "香蕉假莖在農作收成後常被當作廢棄物堆棄，學生好奇其為何能支撐數十公斤沉重蕉串卻不倒伏。",
+        coreValue: "從農業廢棄物化腐朽為神奇，教師擔任探究引導者角色，啟發學生設計高嚴謹度之落體抗震實驗，展現最高規格之探究指導典範。",
+        competencies: ["自-J-A1 保持對生活廢棄物利用的創新思維", "自-J-C1 團隊合作進行長週期科學專案"],
+        steps: [
+          { title: "歷程一：假莖結構與含水率探測", desc: "引導學生剖開香蕉假莖，測量內部蜂窩狀氣室幾何排列與保水機制。" },
+          { title: "歷程二：抗震與緩衝落體衝擊實驗", desc: "自製雞蛋落下緩衝測試台，比較香蕉假莖纖維與保麗龍包材之吸震效能。" },
+          { title: "歷程三：成果發表與答辯演練", desc: "指導學生製作高水準科學海報與影音報告，勇奪全國總決賽第一名！" }
+        ],
+        rubrics: [
+          { dim: "探究原創性", high: "農業廢棄物仿生應用極具商品化與環保潛力，評審一致最高評價", mid: "-", low: "-" }
+        ],
+        citation: "教育部國民及學前教育署 臺教國署高字第 1110042817 號，指導學生榮獲 2022 全國科學探究競賽國中組【第一名】。"
+      }
+    ];
+
+    // Certificates Gallery Data (20 Items)
+    const CERTIFICATES = [
+      {
+        title: "苗栗縣 114 素養導向教案【跨領域】首獎（第 1 名）",
+        awardOrg: "苗栗縣政府教育處",
+        img: "assets/certificates/award-cross-disciplinary-first.png",
+        planId: "contentment-bamboo"
+      },
+      {
+        title: "苗栗縣 114 毒品危害防制教案 特優（第 1 名）",
+        awardOrg: "苗栗縣政府教育處 ‧ 毒防中心",
+        img: "assets/certificates/award-anti-drug-special.png",
+        planId: "anti-drug"
+      },
+      {
+        title: "2026 全國科學探究競賽 教師組 銅獎（全國第 3 名）",
+        awardOrg: "教育部國民及學前教育署",
+        img: "assets/certificates/award-science-2026-bronze.png",
+        planId: "succulent-stream"
+      },
+      {
+        title: "2022 全國科學探究競賽 國中組 第一名（指導教師獎）",
+        awardOrg: "教育部國民及學前教育署",
+        img: "assets/certificates/award-science-2022-banana-first.png",
+        planId: "banana-stem-first"
+      },
+      {
+        title: "苗栗縣 114 標準本位評量示例競賽【優選】",
+        awardOrg: "苗栗縣政府教育處",
+        img: "assets/certificates/award-math-standard-assessment.png",
+        planId: "grad-trip-assessment"
+      },
+      {
+        title: "苗栗縣 114 生命教育融入教案《快樂的祕密配方》優等",
+        awardOrg: "苗栗縣政府教育處",
+        img: "assets/certificates/award-life-edu-happy-formula.png",
+        planId: "happy-formula"
+      },
+      {
+        title: "苗栗縣 114 生命教育融入教案《我，是誰？》優等",
+        awardOrg: "苗栗縣政府教育處",
+        img: "assets/certificates/award-life-edu-who-we-are.png",
+        planId: "who-we-are"
+      },
+      {
+        title: "苗栗縣 114 國際教育優良課程方案【佳作】",
+        awardOrg: "苗栗縣政府教育處",
+        img: "assets/certificates/award-international-luzhunan.png",
+        planId: "luzhunan-international"
+      },
+      {
+        title: "2025 全國科學探究競賽 教師組《水的魔法實驗室》入選",
+        awardOrg: "國立高雄師範大學 ‧ 大會",
+        img: "assets/certificates/award-science-2025-selected.jpg",
+        planId: "water-magic-lab"
+      },
+      {
+        title: "2023 全國科學探究競賽 教師組《聲音真奇妙》佳作",
+        awardOrg: "教育部國民及學前教育署",
+        img: "assets/certificates/award-science-2023-sound.jpg",
+        planId: "sound-miracle"
+      },
+      {
+        title: "2023 全國科學探究競賽 教師組《看不見的真相-風》佳作",
+        awardOrg: "教育部國民及學前教育署",
+        img: "assets/certificates/award-science-2023-wind.jpg",
+        planId: "wind-truth"
+      },
+      {
+        title: "2023 全國科學探究競賽 教師組《寶貴的水》入選",
+        awardOrg: "全國科學探究競賽大會",
+        img: "assets/certificates/award-science-2023-water.jpg",
+        planId: "precious-water"
+      },
+      {
+        title: "2022 全國科學探究競賽 教師組《植物莖仿生》入選",
+        awardOrg: "全國科學探究競賽大會",
+        img: "assets/certificates/award-science-2022-bionics.jpg",
+        planId: "plant-stem-bionics"
+      },
+      {
+        title: "教育部人權教育教案徵件競賽《人性觀測站》佳作",
+        awardOrg: "教育部國民及學前教育署",
+        img: "assets/certificates/award-human-rights.jpg",
+        planId: "human-rights-observatory"
+      },
+      {
+        title: "高師大 111 學年度新課綱實務教案比賽【優等】",
+        awardOrg: "國立高雄師範大學",
+        img: "assets/certificates/award-nknu-plant-stem.jpg",
+        planId: "nature-teacher-stem"
+      },
+      {
+        title: "教育部【數位教學能力檢測】精熟級證書",
+        awardOrg: "教育部",
+        img: "assets/certificates/cert-digital-teaching-mastery.png",
+        planId: "digital-brick-window"
+      },
+      {
+        title: "國立高雄師範大學【教育實習優良】獎狀",
+        awardOrg: "國立高雄師範大學",
+        img: "assets/certificates/cert-internship-excellence.png",
+        planId: null
+      },
+      {
+        title: "第五期國中【數學活動師】證書",
+        awardOrg: "國立臺灣師範大學數學教育中心",
+        img: "assets/certificates/cert-math-activity-leader.jpg",
+        planId: "grad-trip-assessment"
+      },
+      {
+        title: "環境部【環境教育人員認證】",
+        awardOrg: "行政院環保署 / 環境部",
+        img: "assets/certificates/cert-env-officer.jpg",
+        planId: "green-magic-architecture"
+      }
+    ];
+
+    // State Variables
+    let currentCategory = "all";
+    let currentStage = "all";
+    let currentSearchTerm = "";
+
+    // DOM Elements
+    const cardsGrid = document.getElementById("cardsGrid");
+    const galleryGrid = document.getElementById("galleryGrid");
+    const visibleCount = document.getElementById("visibleCount");
+    const searchInput = document.getElementById("searchInput");
+    
+    // Modal Elements
+    const detailModal = document.getElementById("detailModal");
+    const modalClose = document.getElementById("modalClose");
+    const modalAwardBadge = document.getElementById("modalAwardBadge");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalSubtitle = document.getElementById("modalSubtitle");
+    const modalProblem = document.getElementById("modalProblem");
+    const modalCoreValue = document.getElementById("modalCoreValue");
+    const modalTargetGrade = document.getElementById("modalTargetGrade");
+    const modalHours = document.getElementById("modalHours");
+    const modalSubjects = document.getElementById("modalSubjects");
+    const modalCompetenciesList = document.getElementById("modalCompetenciesList");
+    const modalTimeline = document.getElementById("modalTimeline");
+    const modalRubricContainer = document.getElementById("modalRubricContainer");
+    const modalCitationText = document.getElementById("modalCitationText");
+    const modalAuthorInfo = document.getElementById("modalAuthorInfo");
+    const modalBtnCert = document.getElementById("modalBtnCert");
+    const modalBtnDownload = document.getElementById("modalBtnDownload");
+
+    // Lightbox Elements
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+
+    // Render Cards
+    function renderCards() {
+      const filtered = LESSON_PLANS.filter(plan => {
+        const matchesCategory = (currentCategory === "all") || (plan.category === currentCategory);
+        const matchesStage = (currentStage === "all") || (plan.stage === currentStage);
+        
+        let matchesSearch = true;
+        if (currentSearchTerm.trim() !== "") {
+          const term = currentSearchTerm.toLowerCase();
+          matchesSearch = plan.title.toLowerCase().includes(term) ||
+                          plan.summary.toLowerCase().includes(term) ||
+                          plan.honor.toLowerCase().includes(term) ||
+                          plan.subjects.toLowerCase().includes(term) ||
+                          plan.categoryName.toLowerCase().includes(term);
+        }
+        return matchesCategory && matchesStage && matchesSearch;
+      });
+
+      visibleCount.textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        cardsGrid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 60px 20px; background: #fff; border-radius: 12px; border: 1px dashed #cbd5e1;">
+            <div style="font-size: 40px; margin-bottom: 12px;">🔍</div>
+            <h3 style="color: #0f172a; margin-bottom: 8px; font-family: var(--font-serif);">查無符合條件之教案</h3>
+            <p style="color: #64748b; font-size: 14px;">請嘗試更換分類、學習階段，或清除搜尋關鍵字重新檢索。</p>
+          </div>
+        `;
+        return;
+      }
+
+      cardsGrid.innerHTML = filtered.map(plan => {
+        let ribbonClass = "first";
+        let ribbonIcon = "🥇";
+        if (plan.honorType === "national") {
+          ribbonClass = "national";
+          ribbonIcon = "🥉";
+        } else if (plan.honorType === "national-champ") {
+          ribbonClass = "first";
+          ribbonIcon = "👑";
+        } else if (plan.honorType === "special") {
+          ribbonClass = "special";
+          ribbonIcon = "⭐";
+        }
+
+        const chipsHtml = (plan.competencies || []).slice(0, 2).map(c => {
+          const code = c.split(" ")[0] || c;
+          return `<span class="chip">${code}</span>`;
+        }).join("");
+
+        return `
+          <div class="plan-card" data-id="${plan.id}">
+            <div class="card-top">
+              <div class="award-ribbon ${ribbonClass}">
+                <span>${ribbonIcon}</span>
+                <span>${plan.honor.length > 34 ? plan.honor.substring(0, 32) + '...' : plan.honor}</span>
+              </div>
+              <h3 class="card-title" onclick="openPlanModal('${plan.id}')">${plan.title}</h3>
+              <div class="card-meta">
+                <span>👤 ${plan.author.split('（')[0]}</span>
+                <span>⏱️ ${plan.hours}</span>
+                <span>📚 ${plan.grade.split('（')[0]}</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc">${plan.summary}</p>
+              <div class="competency-chips">
+                ${chipsHtml}
+                <span class="chip" style="background:#e0f2fe; color:#0369a1;">${plan.categoryName}</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button class="btn-view-plan" onclick="openPlanModal('${plan.id}')">深入閱讀教案 →</button>
+              ${plan.certImg ? `<button class="btn-cert-preview" onclick="openLightbox('${plan.certImg}', '${plan.title} 獲獎證書')"><span>📜</span> 檢驗獎狀</button>` : ''}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Render Certificate Gallery
+    function renderGallery() {
+      galleryGrid.innerHTML = CERTIFICATES.map((cert, idx) => `
+        <div class="gallery-item" onclick="openLightbox('${cert.img}', '${cert.title} - ${cert.awardOrg}')">
+          <div class="gallery-thumb">
+            <img src="${cert.img}" alt="${cert.title}" loading="lazy">
+            <div class="gallery-thumb-overlay">點擊放大檢驗 🔍</div>
+          </div>
+          <div class="gallery-caption">
+            ${cert.title}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // Modal Operations
+    let currentActivePlan = null;
+
+    function openPlanModal(planId) {
+      const plan = LESSON_PLANS.find(p => p.id === planId);
+      if (!plan) return;
+      currentActivePlan = plan;
+
+      modalTitle.textContent = plan.title;
+      modalAwardBadge.className = `modal-award-badge ${plan.honorType === 'national' ? 'award-ribbon national' : 'award-ribbon first'}`;
+      modalAwardBadge.textContent = "🏆 " + plan.honor;
+      modalSubtitle.innerHTML = `
+        <span>👤 主筆作者：${plan.author}</span>
+        <span>🏷️ 領域模組：${plan.categoryName}</span>
+        <span>⏱️ 節數：${plan.hours}</span>
+      `;
+
+      modalProblem.textContent = plan.problem || "針對現行課堂情境之教學痛點，提供系統化探究與實作解方。";
+      modalCoreValue.textContent = plan.coreValue || plan.summary;
+
+      modalTargetGrade.textContent = plan.grade;
+      modalHours.textContent = plan.hours;
+      modalSubjects.textContent = plan.subjects;
+
+      modalCompetenciesList.innerHTML = (plan.competencies || []).map(c => `<div style="margin-bottom: 6px;">• <strong>${c}</strong></div>`).join("") || "具備跨領域思考與自主探究核心素養。";
+
+      modalTimeline.innerHTML = (plan.steps || []).map((step, idx) => `
+        <div class="step-item">
+          <div class="step-badge">${idx + 1}</div>
+          <div>
+            <div class="step-title">${step.title}</div>
+            <div class="step-desc">${step.desc}</div>
+          </div>
+        </div>
+      `).join("");
+
+      if (plan.rubrics && plan.rubrics.length > 0) {
+        modalRubricContainer.innerHTML = `
+          <table class="rubric-table">
+            <thead>
+              <tr>
+                <th style="width: 25%;">評量維度</th>
+                <th style="width: 45%;">優異表現規準 (High)</th>
+                <th style="width: 30%;">基礎表現規準 (Mid)</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${plan.rubrics.map(r => `
+                <tr>
+                  <td><strong>${r.dim}</strong></td>
+                  <td>${r.high}</td>
+                  <td>${r.mid || '-'}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        `;
+      } else {
+        modalRubricContainer.innerHTML = `<p style="font-size:13.5px; color:#64748b;">本教案採形成性評量與學生互評檢核表進行多元評量。</p>`;
+      }
+
+      modalCitationText.textContent = plan.citation || plan.honor;
+      modalAuthorInfo.innerHTML = `
+        本教案由<strong>苗栗縣頭份市永貞國民小學 徐秉鴻 老師</strong>主筆研發。已取得主辦單位正式獎勵與文號備查，版權歸屬教育主管機關與作者所有，歡迎教育夥伴參照與觀摩引用。
+      `;
+
+      if (plan.certImg) {
+        modalBtnCert.style.display = "inline-flex";
+        modalBtnCert.onclick = () => openLightbox(plan.certImg, `${plan.title} - 官方獲獎證書`);
+      } else {
+        modalBtnCert.style.display = "none";
+      }
+
+      if (plan.pdfFile) {
+        modalBtnDownload.style.display = "inline-flex";
+        modalBtnDownload.href = plan.pdfFile;
+      } else {
+        modalBtnDownload.style.display = "none";
+      }
+
+      // Reset to first tab
+      document.querySelectorAll(".modal-tab").forEach(t => t.classList.remove("active"));
+      document.querySelectorAll(".tab-content").forEach(c => c.classList.remove("active"));
+      document.querySelector('[data-tab="tabConcept"]').classList.add("active");
+      document.getElementById("tabConcept").classList.add("active");
+
+      detailModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    modalClose.onclick = () => {
+      detailModal.classList.remove("open");
+      document.body.style.overflow = "";
+    };
+
+    detailModal.onclick = (e) => {
+      if (e.target === detailModal) {
+        detailModal.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+    };
+
+    // Modal Tabs Navigation
+    document.querySelectorAll(".modal-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".modal-tab").forEach(t => t.classList.remove("active"));
+        document.querySelectorAll(".tab-content").forEach(c => c.classList.remove("active"));
+        tab.classList.add("active");
+        const target = tab.dataset.tab;
+        document.getElementById(target).classList.add("active");
+      });
+    });
+
+    // Lightbox Operations
+    function openLightbox(imgSrc, caption) {
+      lightboxImg.src = imgSrc;
+      lightboxCaption.textContent = caption || "官方榮譽證書";
+      lightbox.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    lightboxClose.onclick = () => {
+      lightbox.classList.remove("open");
+      document.body.style.overflow = "";
+    };
+
+    lightbox.onclick = (e) => {
+      if (e.target === lightbox || e.target === lightboxClose) {
+        lightbox.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+    };
+
+    // Keyboard ESC to close modals
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        if (lightbox.classList.contains("open")) {
+          lightbox.classList.remove("open");
+          document.body.style.overflow = "";
+        } else if (detailModal.classList.contains("open")) {
+          detailModal.classList.remove("open");
+          document.body.style.overflow = "";
+        }
+      }
+    });
+
+    // Category Filter Buttons
+    document.querySelectorAll("#categoryFilters .filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#categoryFilters .filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCategory = btn.dataset.filter;
+        renderCards();
+      });
+    });
+
+    // Stage Filter Buttons
+    document.querySelectorAll("#stageFilters .filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#stageFilters .filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentStage = btn.dataset.stage;
+        renderCards();
+      });
+    });
+
+    // Search Input Listener
+    searchInput.addEventListener("input", (e) => {
+      currentSearchTerm = e.target.value;
+      renderCards();
+    });
+
+    // Initialize on page load
+    document.addEventListener("DOMContentLoaded", () => {
+      renderCards();
+      renderGallery();
+    });
+  </script>
+</body>
+</html>
